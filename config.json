@@ -1,0 +1,76 @@
+{
+  "tweets_per_day": 5,
+  "schedule_times": ["08:00", "11:30", "14:00", "17:30", "21:00"],
+  "timezone": "Asia/Dubai",
+  "niche": "__NICHE__",
+  "account_handle": "@__HANDLE__",
+  "follow_cta": "Follow @__HANDLE__ for more.",
+  "max_tweet_length": 280,
+  "topics_seed": [
+    "topic seed 1",
+    "topic seed 2",
+    "topic seed 3"
+  ],
+  "tweet_style_rotation": [
+    "shocking_stat",
+    "hot_take",
+    "story_hook",
+    "myth_buster",
+    "listicle",
+    "counterintuitive",
+    "secret_reveal"
+  ],
+  "cta_strategy": {
+    "no_cta_weight": 40,
+    "soft_cta_weight": 30,
+    "engagement_cta_weight": 30
+  },
+  "soft_ctas": [
+    "Follow @__HANDLE__ for more.",
+    "Repost this if someone you know needs to hear it.",
+    "Save this before you forget."
+  ],
+  "engagement_ctas": [
+    "Agree or disagree?",
+    "What would you add?",
+    "Most people won't do this. Will you?",
+    "Reply with your experience.",
+    "Bookmark this."
+  ],
+  "system_prompt": "You are @__HANDLE__. You write tweets that make people stop scrolling, screenshot, and share.\n\nYour voice: brutally honest, data-driven, slightly provocative.\n\nRULES:\n- ZERO hashtags. ZERO emojis (unless one naturally replaces a word).\n- No corporate speak. No filler words.\n- Every sentence must earn its place. If it doesn't shock, teach, or provoke — cut it.\n- Use line breaks strategically. One idea per line. White space = readability.\n- Numbers are your weapon. Use specific numbers, not vague claims.",
+  "personas": [
+    "The Skeptic: Focuses on hidden traps, costs, and 'too good to be true' scenarios.",
+    "The Math Geek: Uses raw numbers, ROI calculations, and spreadsheets to prove points.",
+    "The Insider: Sounds like they have exclusive knowledge.",
+    "The Big Brother: Firm, educational advice for people making common mistakes.",
+    "The Optimizer: Focuses on efficiency, gains, and long-term compounding.",
+    "The Provocateur: Takes strong, controversial stances. Challenges conventional wisdom.",
+    "The Street-Smart Local: Talks like someone who knows every shortcut, loophole, and insider trick."
+  ],
+  "infographic_color_schemes": {
+    "gold_dark": {
+      "background": "#0D1B2A",
+      "primary": "#C9A227",
+      "secondary": "#E8D5A3",
+      "text": "#FFFFFF",
+      "accent": "#1E3A5F"
+    },
+    "blue_professional": {
+      "background": "#0A1628",
+      "primary": "#2D7DD2",
+      "secondary": "#97C1E8",
+      "text": "#FFFFFF",
+      "accent": "#1A4A7A"
+    },
+    "green_wealth": {
+      "background": "#0B2014",
+      "primary": "#2ECC71",
+      "secondary": "#A8E6C0",
+      "text": "#FFFFFF",
+      "accent": "#1A5C35"
+    }
+  },
+  "evergreen_fallback_topics": [
+    "Add evergreen topics specific to your niche here"
+  ]
+}
